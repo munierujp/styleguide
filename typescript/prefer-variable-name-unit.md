@@ -1,4 +1,4 @@
-# prefer-variable-name-unit.md
+# prefer-variable-name-unit
 
 時間や距離など単位のある数値を表す変数の名前には単位を含めてください。
 
